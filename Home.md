@@ -5,9 +5,9 @@ hours:
 note:
 
 ### Sanna:
-session: 1 \n
-date: 2021/01/28 \n
-hours: 4 \n
+session: 1 <h>
+date: 2021/01/28 
+hours: 4 
 note: same as sigrid
 
 ### Viima:
