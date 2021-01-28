@@ -18,6 +18,13 @@ hours: 4
 note: same as sigrid
 
 ### Viima:
+session: 1 
+
+date: 2021/01/28 
+
+hours: 4 
+
+note: same as sigrid
 
 ### Sigrid:
 session: 1
