@@ -4,12 +4,16 @@ date:
 hours:
 note:
 
-# Sanna:
-
-# Viima:
-
-# Sigrid:
+### Sanna:
 session: 1
 date: 2021/01/28
-hours: 1
+hours: 4
+note: same as sigrid
+
+### Viima:
+
+### Sigrid:
+session: 1
+date: 2021/01/28
+hours: 4
 note: tein python tiedoston firstsearchengine, kopioin tarvittavat koodit, lisäsin loopin
