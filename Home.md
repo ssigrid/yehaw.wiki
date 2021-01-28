@@ -1,7 +1,11 @@
 kopiokaa kun täytätte:
+
 session: 
+
 date:
+
 hours:
+
 note:
 
 ### Sanna:
