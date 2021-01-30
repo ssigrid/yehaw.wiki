@@ -18,18 +18,19 @@ hours: 4
 note: same as sigrid
 
 ### Viima:
-session: 1 date: 2021/01/28 
-hours: 4 
+session: 1<br>
+date: 2021/01/28<br>
+hours: 4<br>
 note: same as sigrid
-<br>
-session: 2 
-date: 2021/01/28 
-hours: 1
+
+session: 2<br>
+date: 2021/01/28<br>
+hours: 1<br>
 note: wrote the function to read the file
-<br>
-session: 3 
-date: 2021/01/30 
-hours: 1
+
+session: 3<br>
+date: 2021/01/30<br>
+hours: 1<br>
 note: added a bunch of code into the html file
 
 ### Sigrid:
