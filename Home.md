@@ -1,21 +1,20 @@
 kopiokaa kun täytätte:
 
-session: 
-
-date:
-
-hours:
-
-note:
+session:  <br>
+date:  <br>
+hours:  <br>
+note:  <br>
 
 ### Sanna:
-session: 1 
-
-date: 2021/01/28 
-
-hours: 4 
-
+session: 1 <br>
+date: 2021/01/28 <br>
+hours: 4 <br>
 note: same as sigrid
+
+session: 2 <br>
+date: 2021/02/01 <br>
+hours: 3 <br>
+note: added code so that when you search something, it shows the article's name <br>
 
 ### Viima:
 session: 1<br>
@@ -34,10 +33,7 @@ hours: 1<br>
 note: added a bunch of code into the html file
 
 ### Sigrid:
-session: 1
-
-date: 2021/01/28
-
-hours: 4
-
+session: 1 <br>
+date: 2021/01/28 <br>
+hours: 4 <br>
 note: tein python tiedoston firstsearchengine, kopioin tarvittavat koodit, lisäsin loopin
