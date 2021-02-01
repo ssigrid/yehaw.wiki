@@ -1,11 +1,11 @@
-## Kopiokaa kun täytätte
+### Kopiokaa kun täytätte
 
 session:  <br>
 date:  <br>
 hours:  <br>
 note:  <br>
 
-### Sanna:
+## Sanna:
 session: 1 <br>
 date: 2021/01/28 <br>
 hours: 4 <br>
@@ -16,8 +16,7 @@ date: 2021/02/01 <br>
 hours: 3 <br>
 note: added code so that when you search something, it shows the article's name <br>
 
-
-### Viima:
+## Viima:
 session: 1<br>
 date: 2021/01/28<br>
 hours: 4<br>
@@ -33,8 +32,7 @@ date: 2021/01/30<br>
 hours: 1<br>
 note: added a bunch of code into the html file
 
-
-### Sigrid:
+## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
 hours: 4 <br>
