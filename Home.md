@@ -32,6 +32,11 @@ date: 2021/01/30<br>
 hours: 1<br>
 note: added a bunch of code into the html file
 
+session: 4<br>
+date: 2021/02/02<br>
+hours: 3<br>
+note: fought with my python, tried to solve our eval problem and failed
+
 ## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
