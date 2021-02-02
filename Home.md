@@ -36,4 +36,10 @@ note: added a bunch of code into the html file
 session: 1 <br>
 date: 2021/01/28 <br>
 hours: 4 <br>
-note: tein python tiedoston firstsearchengine, kopioin tarvittavat koodit, lisäsin loopin
+note: made the python file firstsearchengine, copied the necessary code, added the loop
+
+
+session: 2 <br>
+date:  2021/02/01<br>
+hours: 3 <br>
+note:  changed the file name, added Viima's code to main code, tried whole lot of other things<br>
