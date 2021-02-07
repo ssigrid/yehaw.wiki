@@ -37,6 +37,16 @@ date: 2021/02/02<br>
 hours: 3<br>
 note: fought with my python, tried to solve our eval problem and failed
 
+session: 5<br>
+date: 2021/02/06<br>
+hours: 3<br>
+note: tried to make the previous week's search engine work better, succeeded partly
+
+session: 6<br>
+date: 2021/02/07<br>
+hours: 3<br>
+note: created the bare bones for the relevance search engine, worked a little on its stemming problems
+
 ## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
