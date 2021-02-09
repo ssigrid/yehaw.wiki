@@ -60,6 +60,11 @@ hours: 3 <br>
 note:  changed the file name, added Viima's code to main code, tried whole lot of other things<br>
 
 session: 3 <br>
-date: 2021/02/01<br>
+date: 2021/02/04<br>
 hours: 3<br>
 note: made the stemmer and looked at other parts of task 2
+
+session: 4 <br>
+date: 2021/02/09 <br>
+hours:  3 <br>
+note:  made code for stemmer and exact match with Viima, and tried the wildcard thing <br>
