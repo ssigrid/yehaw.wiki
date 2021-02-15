@@ -68,3 +68,8 @@ session: 4 <br>
 date: 2021/02/09 <br>
 hours:  3 <br>
 note:  made code for stemmer and exact match with Viima, and tried the wildcard thing <br>
+
+session:  5<br>
+date:  2021/02/15<br>
+hours:  2<br>
+note:  updated README.md and tried to get the environment to work (got a bit further but still no luck)<br>
