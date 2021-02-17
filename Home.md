@@ -16,6 +16,16 @@ date: 2021/02/01 <br>
 hours: 3 <br>
 note: added code so that when you search something, it shows the article's name <br>
 
+session: 3 <br>
+date: 2021/02/16 <br>
+hours: 1.5 <br>
+note: Tried to figure out how to show the results, didn't really get anywhere. <br>
+
+session: 4 <br>
+date: 2021/02/17 <br>
+hours: 5 <br>
+note: Worked on the search engine interface with Viima. <br>
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
