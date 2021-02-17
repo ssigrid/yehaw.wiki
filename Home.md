@@ -57,6 +57,11 @@ date: 2021/02/07<br>
 hours: 3<br>
 note: created the bare bones for the relevance search engine, worked a little on its stemming problems
 
+session: 7<br>
+date: 2021/02/16<br>
+hours: 6<br>
+note: merged the search engine functions with the flask python file, fistfought the file for hours to make the html page receive the right kind of code, succeeded eventually
+
 ## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
