@@ -83,3 +83,8 @@ session:  5<br>
 date:  2021/02/15<br>
 hours:  2<br>
 note:  updated README.md and tried to get the environment to work (got a bit further but still no luck)<br>
+
+session: 6<br>
+date: 2021/02/17
+hours: 3+1
+note: tried to get the matches printed on the page, and later cleaned up the code removing useless and unnecessary parts.
