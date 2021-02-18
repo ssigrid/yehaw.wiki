@@ -93,3 +93,8 @@ session: 6<br>
 date: 2021/02/17
 hours: 3+0.5
 note: tried to get the matches printed on the page, and later cleaned up the code that worked by removing useless and unnecessary parts.
+
+session:  7<br>
+date:  2021/02/18<br>
+hours: 5 <br>
+note: made the frequency counter for final projects plotting, and started the plotting <br>
