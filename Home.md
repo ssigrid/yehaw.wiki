@@ -98,3 +98,8 @@ session:  7<br>
 date:  2021/02/18<br>
 hours: 5 <br>
 note: made the frequency counter for final projects plotting, and started the plotting <br>
+
+session: 8 <br>
+date:  2021/02/22<br>
+hours:  2<br>
+note:  finished the plotting, and added it to the main program<br>
