@@ -113,3 +113,8 @@ session: 8 <br>
 date:  2021/02/22<br>
 hours:  2<br>
 note:  finished the plotting, and added it to the main program<br>
+
+session:  9<br>
+date: 2021/02/22 <br>
+hours:  2<br>
+note:  did embedding with viima and died inside<br>
