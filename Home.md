@@ -31,6 +31,11 @@ date: 2021/02/23 <br>
 hours: 3 <br>
 note: Copied books from Gutenberg. <br>
 
+session: 6 <br>
+date: 2021/02/24 <br>
+hours: 4 <br>
+note: Made one big file of the books and also made a stemmed version of it. <br>
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
@@ -95,8 +100,8 @@ hours:  2<br>
 note:  updated README.md and tried to get the environment to work (got a bit further but still no luck)<br>
 
 session: 6<br>
-date: 2021/02/17
-hours: 3+0.5
+date: 2021/02/17 <br>
+hours: 3+0.5 <br>
 note: tried to get the matches printed on the page, and later cleaned up the code that worked by removing useless and unnecessary parts.
 
 session:  7<br>
