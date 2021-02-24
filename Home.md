@@ -26,6 +26,11 @@ date: 2021/02/17 <br>
 hours: 5 <br>
 note: Worked on the search engine interface with Viima. <br>
 
+session: 5 <br>
+date: 2021/02/23 <br>
+hours: 3 <br>
+note: Copied books from Gutenberg. <br>
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
