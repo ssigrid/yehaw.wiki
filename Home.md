@@ -72,6 +72,11 @@ date: 2021/02/16<br>
 hours: 6<br>
 note: merged the search engine functions with the flask python file, fistfought the file for hours to make the html page receive the right kind of code, succeeded eventually
 
+session:  8<br>
+date: 2021/02/22<br>
+hours: 2<br>
+note: did embedding with sigrid and died inside<br>
+
 ## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
