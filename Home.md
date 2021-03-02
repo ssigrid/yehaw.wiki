@@ -75,7 +75,12 @@ note: merged the search engine functions with the flask python file, fistfought 
 session:  8<br>
 date: 2021/02/22<br>
 hours: 2<br>
-note: did embedding with sigrid and died inside<br>
+note: did embedding with sigrid and died inside
+
+session:  9<br>
+date: 2021/03/02<br>
+hours: 2<br>
+note: googled some numpy documentation/tutorials and fixed the boolean search
 
 ## Sigrid:
 session: 1 <br>
