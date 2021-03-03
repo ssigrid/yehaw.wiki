@@ -128,3 +128,8 @@ session:  9<br>
 date: 2021/02/22 <br>
 hours:  2<br>
 note:  did embedding with viima and died inside<br>
+
+session: 10 <br>
+date: 2021/03/03 <br>
+hours: 2 <br>
+note: Started the plotting from beginning so it could fit the final project and work with the embedding <br>
