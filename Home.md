@@ -36,6 +36,11 @@ date: 2021/02/24 <br>
 hours: 4 <br>
 note: Made one big file of the books and also made a stemmed version of it. <br>
 
+session: 7 <br>
+date: 2021/03/02 <br>
+hours: 2 <br>
+note: Worked on the cowboy songs -file. <br>
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
