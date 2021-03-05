@@ -138,3 +138,8 @@ session: 10 <br>
 date: 2021/03/03 <br>
 hours: 2 <br>
 note: Started the plotting from beginning so it could fit the final project and work with the embedding <br>
+
+session:  11 <br>
+date:  2021/03/05<br>
+hours: 4 <br>
+note: Worked with personal issues with PKE and finalized the dataset for seaborn <br>
