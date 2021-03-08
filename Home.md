@@ -82,15 +82,25 @@ date: 2021/02/16<br>
 hours: 6<br>
 note: merged the search engine functions with the flask python file, fistfought the file for hours to make the html page receive the right kind of code, succeeded eventually
 
-session:  8<br>
+session: 8<br>
 date: 2021/02/22<br>
 hours: 2<br>
 note: did embedding with sigrid and died inside
 
-session:  9<br>
+session: 9<br>
 date: 2021/03/02<br>
 hours: 2<br>
 note: googled some numpy documentation/tutorials and fixed the boolean search
+
+session: 10<br>
+date: 2021/03/06<br>
+hours: 1.5<br>
+note: changed singlerank to topicrank, made the html page show only the first line of lyrics unless the mouse is on top of the lyrics div
+
+session: 11<br>
+date: 2021/03/08<br>
+hours: 3.5 <br>
+note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other
 
 ## Sigrid:
 session: 1 <br>
