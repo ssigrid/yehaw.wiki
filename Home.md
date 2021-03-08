@@ -143,3 +143,9 @@ session:  11 <br>
 date:  2021/03/05<br>
 hours: 4 <br>
 note: Worked with personal issues with PKE and finalized the dataset for seaborn <br>
+
+session:  12<br>
+date: 2021/03/08 <br>
+hours: 3.5 <br>
+note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other <br>
+
