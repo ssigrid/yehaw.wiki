@@ -41,6 +41,11 @@ date: 2021/03/02 <br>
 hours: 2 <br>
 note: Worked on the cowboy songs -file. <br>
 
+session: 8 <br>
+date: 2021/03/08 <br>
+hours: 3.5 <br>
+note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other <br>
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
