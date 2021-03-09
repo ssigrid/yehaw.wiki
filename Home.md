@@ -107,6 +107,11 @@ date: 2021/03/08<br>
 hours: 3.5 <br>
 note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other
 
+session: 12<br>
+date: 2021/03/09<br>
+hours: 4 <br>
+note: worked all together to fix plotting some more, embedded the plots to the html page
+
 ## Sigrid:
 session: 1 <br>
 date: 2021/01/28 <br>
