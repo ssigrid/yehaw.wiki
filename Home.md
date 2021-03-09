@@ -48,8 +48,8 @@ note: worked all together to fix plotting data several times, and made the plott
 
 session: 9 <br>
 date: 2021/03/09 <br>
-hours: 4 <br>
-note: Worked on wildcard search and CSS with Sigrid. <br>
+hours: 4 + 0.5<br>
+note: 4: Worked on wildcard search and CSS with Sigrid. 0.5: Edited readme and did some minor stuff in the css file.<br>
 
 ## Viima:
 session: 1<br>
