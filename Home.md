@@ -169,3 +169,7 @@ date: 2021/03/08 <br>
 hours: 3.5 <br>
 note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other <br>
 
+session: 13 <br>
+date:  2021/03/09<br>
+hours: 4 <br>
+note: worked on css with Sanna and on the several problems of plotting with Viima <br>
