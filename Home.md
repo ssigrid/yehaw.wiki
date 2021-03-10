@@ -184,3 +184,8 @@ session: 13 <br>
 date:  2021/03/09<br>
 hours: 4 <br>
 note: worked on css with Sanna and on the several problems of plotting with Viima <br>
+
+session:  14 <br>
+date:  2021/03/10 <br>
+hours: 4.5 <br>
+note: Worked on wildcard search and CSS and index.html. Fixed the problem with seaborn.  <br>
