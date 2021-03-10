@@ -51,6 +51,12 @@ date: 2021/03/09 <br>
 hours: 4 + 0.5<br>
 note: 4: Worked on wildcard search and CSS with Sigrid. 0.5: Edited readme and did some minor stuff in the css file.<br>
 
+session: 10 <br>
+date: 2021/03/10 <br>
+hours: 4 <br>
+note: Worked on wildcard search and CSS and index.html. Tried to work out the Seaborn problem. <br>
+
+
 ## Viima:
 session: 1<br>
 date: 2021/01/28<br>
