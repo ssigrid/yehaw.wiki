@@ -110,13 +110,18 @@ note: changed singlerank to topicrank, made the html page show only the first li
 
 session: 11<br>
 date: 2021/03/08<br>
-hours: 3.5 <br>
+hours: 3.5<br>
 note: worked all together to fix plotting data several times, and made the plotting as well as explained some code to each other
 
 session: 12<br>
 date: 2021/03/09<br>
-hours: 4 <br>
+hours: 4<br>
 note: worked all together to fix plotting some more, embedded the plots to the html page
+
+session: 13<br>
+date: 2021/03/10<br>
+hours: 8<br>
+note: helped the others a little, added stem search to the final project, touched up on my old code and simplified it a lot, spent way too much time on making the html page display the results correctly by googling javascript tutorials that ended up being unnecessary and/or too hard
 
 ## Sigrid:
 session: 1 <br>
